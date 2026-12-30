@@ -1,5 +1,7 @@
 # Smart Text Helper
 
+<img width="1769" height="1480" alt="image" src="https://github.com/user-attachments/assets/0675a98f-e701-486a-b27e-7d2c3c0a6a38" />
+
 A simple web app that summarises, simplifies or translates any text using AI.
 
 ## Features
